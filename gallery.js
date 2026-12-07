@@ -1,4 +1,4 @@
-// side-swipe gallery: swipe or scroll sideways, click the arrows or dots, or click a slide to go to the next one
+// side-swipe gallery: swipe or scroll sideways, or click the arrows or dots (a click on a slide opens it large: site.js)
 document.querySelectorAll('.gallery').forEach((g) => {
   const track = g.querySelector('.track');
   const slides = [...track.children];
@@ -23,7 +23,6 @@ document.querySelectorAll('.gallery').forEach((g) => {
   };
   g.querySelector('.g-prev').addEventListener('click', () => go(at() - 1));
   g.querySelector('.g-next').addEventListener('click', () => go(at() + 1));
-  track.addEventListener('click', () => go(at() + 1 < slides.length ? at() + 1 : 0));
   track.addEventListener('scroll', mark, { passive: true });
   g.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowLeft') go(at() - 1);

@@ -90,3 +90,26 @@ a:hover > .arrow, a.arrow:hover { color: rgba(0, 0, 0, .8); transform: translate
   .tile:hover .art { filter: none; transform: none; }
   .tile:hover .over { opacity: 0; }
 }
+
+/* ========================= click a picture to see it large ========================= */
+.zoomable { cursor: zoom-in; }
+html.lb-open { overflow: hidden; }
+.lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; background: rgba(18, 18, 18, .9); overflow: auto; cursor: zoom-out; }
+.lightbox[hidden] { display: none; }
+.lb-stage { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; padding: 4vh 6vw; box-sizing: border-box; }
+.lb-stage img, .lb-stage video { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; box-shadow: 0 1rem 4rem rgba(0, 0, 0, .5); }
+.lb-stage img { cursor: zoom-in; }
+/* full size: the picture at its own resolution, scrolled around in the box */
+.lightbox.full { display: block; }
+.lightbox.full .lb-stage { width: max-content; height: auto; min-width: 100%; min-height: 100%; }
+.lightbox.full .lb-stage img { max-width: none; max-height: none; cursor: zoom-out; }
+.lightbox button { position: fixed; z-index: 1; border: 0; background: rgba(255, 255, 255, .12); color: #fff; cursor: pointer; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.lightbox button:hover { background: rgba(255, 255, 255, .25); }
+.lightbox button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.lightbox button[hidden] { display: none; }
+.lb-close { top: 2rem; right: 2rem; width: 4.4rem; height: 4.4rem; font-size: 3rem; line-height: 1; }
+.lb-prev, .lb-next { top: 50%; translate: 0 -50%; width: 5rem; height: 5rem; }
+.lb-prev { left: 2rem; }
+.lb-next { right: 2rem; }
+.lightbox .tri { width: 1.6rem; height: 1.4rem; margin: 0; fill: #fff; }
+.lb-count { position: fixed; left: 0; right: 0; bottom: 2rem; margin: 0; text-align: center; color: rgba(255, 255, 255, .7); font-size: max(12px, 1.4rem); pointer-events: none; }

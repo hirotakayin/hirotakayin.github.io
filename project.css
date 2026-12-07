@@ -252,6 +252,8 @@ a.yt svg path { fill: #fff; }
 /* a gallery shaped like its first, square picture */
 .gallery.clear.square .slide { aspect-ratio: 1557 / 1554; }
 /* a link after a page title, opening in a new tab */
-h1 .title-link { font-size: .5em; font-weight: 600; white-space: nowrap; vertical-align: .15em; }
+h1 .title-link { font-weight: inherit; color: #2b7de9; white-space: nowrap; }
+/* a title in clean ink, without the letterpress specks */
+.print h1.clean { filter: none; }
 h1 .title-link:hover { opacity: .6; }
 .ext { display: inline-block; width: 1em; height: 1em; margin-left: .15em; vertical-align: -.12em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }

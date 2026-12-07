@@ -73,8 +73,8 @@ html { scroll-behavior: smooth; }
 .media-set .tile, .media-set .art { height: 100%; }
 .media-set img { height: 100%; object-fit: cover; }
 /* a small photo at the right, under the caption */
-.media-set.side { justify-items: end; align-items: start; }
-.media-set.side img { width: auto; max-width: 60%; height: 28rem; object-fit: contain; transform: rotate(.8deg); filter: url(#print-img) drop-shadow(0 .6rem 1.2rem rgba(0, 0, 0, .16)); }
+.media-set.side { justify-items: start; align-items: start; }
+.media-set.side img { width: auto; max-width: 80%; height: 36.4rem; object-fit: contain; transform: rotate(.8deg); filter: url(#print-img) drop-shadow(0 .6rem 1.2rem rgba(0, 0, 0, .16)); }
 
 /* ========================= 1. postcards: each holds still, then the next stacks over it ========================= */
 .story { position: relative; width: 71rem; margin-left: 29.5rem; }

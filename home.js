@@ -1,5 +1,7 @@
 (function () {
   const $ = (s) => document.querySelector(s);
+  // YouTube refuses to play without a referrer, which a page opened from disk never sends: the thumbnail behind it shows instead
+  if (location.protocol === 'file:') document.querySelectorAll('.photo.video iframe').forEach((f) => f.remove());
 
   /* ======================================================================
      phones: no pinning or scroll effects; each caption sits under what it's about

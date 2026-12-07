@@ -21,6 +21,12 @@
     document.querySelectorAll('.view').forEach((v, i) => v.after(words(v.dataset.text,
       i === 0 ? [['resume', 'resume.html'], ['this summer', 'projects/apple.html']]
         : (v.dataset.trailer ? [['watch the trailer', v.dataset.trailer]] : []).concat([['read more', v.getAttribute('href')]]))));
+    // the side photo beside a caption goes under it instead
+    const sets = document.querySelectorAll('.media-set');
+    document.querySelectorAll('.view').forEach((v, i) => {
+      const img = sets[i] && sets[i].querySelector('img');
+      if (img) v.nextElementSibling.append(Object.assign(img.cloneNode(), { className: 'm-side' }));
+    });
     const cad = $('#cad'), apple = $('#apple-beat'), arts = $('#arts'), about = $('#about');
     cad.prepend(words(cad.dataset.text, [['see more', 'projects.html']]));
     const summer = words(apple.dataset.text, [['this summer at Apple', 'projects/apple.html']]);

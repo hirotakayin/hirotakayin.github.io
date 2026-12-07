@@ -19,7 +19,7 @@
       return box;
     };
     document.querySelectorAll('.view').forEach((v, i) => v.after(words(v.dataset.text,
-      i === 0 ? [['summer internship', 'projects/apple.html'], ['recent project', 'projects/phil-up.html']]
+      i === 0 ? [['summer internship', 'projects/apple.html'], ['recent projects', 'projects.html']]
         : (v.dataset.trailer ? [['watch the trailer', v.dataset.trailer]] : []).concat([['read more', v.getAttribute('href')]]))));
     // the side photo beside a caption goes under it instead
     const sets = document.querySelectorAll('.media-set');

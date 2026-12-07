@@ -31,6 +31,7 @@
     cad.prepend(words(cad.dataset.text, [['see more', 'projects.html']]));
     const summer = words(apple.dataset.text, [['this summer at Apple', 'projects/apple.html']]);
     cad.append(summer);
+    summer.querySelector('.m-links a').classList.add('summer');
     summer.after($('#shanghai'));
     arts.prepend(words(arts.dataset.text, []));
     about.prepend(words(about.dataset.text, []));

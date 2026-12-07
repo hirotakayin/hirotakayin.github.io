@@ -247,7 +247,7 @@ a.yt svg path { fill: #fff; }
 .split img.board { display: block; width: 100%; height: auto; margin-top: 2.4rem; }
 /* a gallery with a video under it, in one picture column */
 .layout.stack .split-pic.stacked { margin: 0; }
-.layout.stack .split-pic.stacked > video, .layout.stack .split-pic.stacked > .gallery + .gallery { margin-top: 2.4rem; }
+.layout.stack .split-pic.stacked > video, .layout.stack .split-pic.stacked > .gallery + .gallery, .layout.stack .split-pic.stacked > video + img { margin-top: 2.4rem; }
 .layout.stack .split-pic.gallery .slide video { width: 100%; height: 100%; object-fit: contain; }
 /* a gallery shaped like its first, square picture */
 .gallery.clear.square .slide { aspect-ratio: 1557 / 1554; }

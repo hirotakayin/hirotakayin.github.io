@@ -47,7 +47,7 @@ html { scroll-behavior: smooth; }
 .lead a { font-weight: 600; }
 .lead a:hover, .extra a:hover, a.extra:hover, .resume-go:hover { opacity: .6; }
 /* room for the longest intro line, so the images below never move */
-.overlay[data-beat="me"] .lead, .overlay[data-beat="cerlab"] .lead, .overlay[data-beat="sun"] .lead,
+.overlay[data-beat="me"] .lead, .overlay[data-beat="cerlab"] .lead, .overlay[data-beat="philup"] .lead, .overlay[data-beat="sun"] .lead,
 .overlay[data-beat="cad"] .lead, .overlay[data-beat="apple"] .lead { min-height: var(--lead-h, 5rem); }
 .caret { display: none; width: 1px; height: 1.05em; margin: 0 .1rem; vertical-align: -.14em; background: var(--ink); }
 .caret.show { display: inline-block; animation: blink 1.05s steps(1) infinite; }
@@ -60,7 +60,7 @@ html { scroll-behavior: smooth; }
 .extra { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 2.4rem; height: 2.8rem; opacity: 0; pointer-events: none; white-space: nowrap; }
 .more, .see, .summer { gap: .5rem; font-weight: 600; }
 .links a { font-weight: 600; }
-.overlay[data-beat="me"] .links,
+.overlay[data-beat="me"] .links:not(.trailer), .overlay[data-beat="philup"] .trailer,
 .overlay[data-beat="cerlab"] .more, .overlay[data-beat="sun"] .more,
 .overlay[data-beat="cad"] .see, .overlay[data-beat="apple"] .summer { opacity: 1; pointer-events: auto; transition: opacity .3s; }
 .summer { top: 4.8rem; }
@@ -72,6 +72,9 @@ html { scroll-behavior: smooth; }
 .media-set.on { opacity: 1; pointer-events: auto; }
 .media-set .tile, .media-set .art { height: 100%; }
 .media-set img { height: 100%; object-fit: cover; }
+/* a small photo at the right, under the caption */
+.media-set.side { justify-items: end; align-items: start; }
+.media-set.side img { width: auto; max-width: 60%; height: 28rem; object-fit: contain; transform: rotate(.8deg); filter: url(#print-img) drop-shadow(0 .6rem 1.2rem rgba(0, 0, 0, .16)); }
 
 /* ========================= 1. postcards: each holds still, then the next stacks over it ========================= */
 .story { position: relative; width: 71rem; margin-left: 29.5rem; }
@@ -84,6 +87,7 @@ html { scroll-behavior: smooth; }
 .view:nth-child(1) { transform: rotate(-.5deg); }
 .view:nth-child(2) { transform: rotate(.55deg); }
 .view:nth-child(3) { transform: rotate(-.3deg); }
+.view:nth-child(4) { transform: rotate(.35deg); }
 /* the picture stays square on a sheet of torn white paper */
 .card { position: relative; display: block; padding: .8rem; isolation: isolate; }
 .card::before { content: ""; position: absolute; z-index: -1; inset: -3rem; background: url("images/card-1.webp") center / 100% 100% no-repeat; }
@@ -91,6 +95,9 @@ html { scroll-behavior: smooth; }
 .view:nth-child(3) .card::before { background-image: url("images/card-3.webp"); }
 .photo { display: block; width: 100%; height: 42.9rem; object-fit: cover; background: #fff; filter: url(#print-img); }
 .photo.ph { background: var(--ph); font-size: 1.6rem; filter: none; }
+/* the trailer plays muted as the picture, filling it like a photo; clicks and the wheel go to the card under it */
+.photo.video { position: relative; overflow: hidden; background: #000 url("images/phil-up-trailer.webp") center / cover; }
+.photo.video iframe { position: absolute; left: 50%; top: 50%; height: 104%; width: auto; aspect-ratio: 16 / 9; translate: -50% -50%; border: 0; pointer-events: none; }
 .chip { position: absolute; left: 4.5rem; top: 17.6rem; padding: 0 1.3rem; background: var(--red); font-size: 2.6rem; line-height: 4.4rem; white-space: nowrap; }
 .view:not(:first-child) .chip { left: 2.4rem; top: 2.4rem; }
 .big { position: absolute; left: 8rem; top: 22.4rem; color: #fff; font-size: 6.3rem; font-weight: 700; line-height: 1; white-space: nowrap; }

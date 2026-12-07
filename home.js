@@ -17,7 +17,8 @@
       return box;
     };
     document.querySelectorAll('.view').forEach((v, i) => v.after(words(v.dataset.text,
-      i === 0 ? [['resume', 'resume.html'], ['this summer', 'projects/apple.html']] : [['read more', v.getAttribute('href')]])));
+      i === 0 ? [['resume', 'resume.html'], ['this summer', 'projects/apple.html']]
+        : (v.dataset.trailer ? [['watch the trailer', v.dataset.trailer]] : []).concat([['read more', v.getAttribute('href')]]))));
     const cad = $('#cad'), apple = $('#apple-beat'), arts = $('#arts'), about = $('#about');
     cad.prepend(words(cad.dataset.text, [['see more', 'projects.html']]));
     const summer = words(apple.dataset.text, [['this summer at Apple', 'projects/apple.html']]);

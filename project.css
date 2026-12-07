@@ -245,3 +245,6 @@ a.yt svg rect { fill: #e62117; }
 a.yt svg path { fill: #fff; }
 /* a picture under a paragraph, the width of the text */
 .split img.board { display: block; width: 100%; height: auto; margin-top: 2.4rem; }
+/* a gallery with a video under it, in one picture column */
+.layout.stack .split-pic.stacked { margin: 0; }
+.layout.stack .split-pic.stacked > video { margin-top: 2.4rem; }

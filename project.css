@@ -126,6 +126,8 @@ figure .ph.soon { min-height: 24rem; border: 1px dashed rgba(0, 0, 0, .25); back
 /* title over the end gallery */
 .layout.stack .pics-title { margin-top: 8rem; }
 .layout.stack .pics-title h2 { margin: 0; }
+/* a full-width player at the end of a page (PHIL-UP assembly) */
+.layout.stack .assembly { margin-top: 2.4rem; }
 .layout.stack .pics-title .soon { font-size: var(--small); font-weight: 400; color: rgba(0, 0, 0, .6); }
 .layout.stack .pics-title + .pics { margin-top: 2rem; }
 .layout.stack .split h2 { margin-top: 0; }
